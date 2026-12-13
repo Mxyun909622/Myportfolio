@@ -734,7 +734,7 @@ const ResourceHub = ({ t }) => {
             </p>
           </div>
           <a
-            href="mailto:Ingrid9096@outlook.com?subject=Resource%20suggestion%20for%20your%20hub"
+            href="mailto:ingridma9096@outlook.com?subject=Resource%20suggestion%20for%20your%20hub"
             className="inline-flex items-center gap-1.5 text-[13px] font-medium text-accent hover:underline underline-offset-4 whitespace-nowrap"
           >
             {t({ zh: '推荐一条资源', en: 'Suggest a resource' })} ↗
